@@ -1,0 +1,22 @@
+services:
+  conejitogym.api:
+    image: ${DOCKER_REGISTRY-}conejitogymapi
+    build:
+      context: .
+      dockerfile: src/ConejitoGym.Api/Dockerfile
+    depends_on:
+      - sqlserver
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: workout-sql
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=YourSecurePassword123!
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+
+volumes:
+  sql_data:

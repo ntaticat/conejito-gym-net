@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConejitoGym.Api/ConejitoGym.Api.csproj" />
+    <Project Path="src/ConejitoGym.Application/ConejitoGym.Application.csproj" />
+    <Project Path="src/ConejitoGym.Domain/ConejitoGym.Domain.csproj" />
+    <Project Path="src/ConejitoGym.Infrastructure/ConejitoGym.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+</Solution>
